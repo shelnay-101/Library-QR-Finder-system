@@ -1,4 +1,4 @@
 // Vercel injects these public environment values at build/runtime via config endpoint.
 // For this static starter, set them in js/config.js before deployment OR use the config file below.
-export const SUPABASE_URL = "https://pthvtrupfmyynubzjqwk.supabase.co";
-export const SUPABASE_ANON_KEY = "sb_publishable_pLTsdsgZCewszefWDGI6MA_DB-Gipye";
+export const SUPABASE_URL = "https://ahucsjpziarrysflrxyc.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_9L6wHXhk4VtFSF4ijzfsxA_Af74zi57";
