@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-4. Open the local URL shown by Vercel (usually http://localhost:3000).
+4. Open the local URL shown by Vercel (https://mylibrary-rosy.vercel.app/).
 
 The browser uses the public Supabase anon key. This is expected. **Never put a Supabase service-role key in browser code or GitHub.** Row Level Security (RLS) protects the database. The anon key is designed to be public; the database policies are the security boundary.
 
